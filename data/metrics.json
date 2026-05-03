@@ -1,0 +1,37 @@
+{
+  "client_name": "TechFlow SaaS",
+  "today": {
+    "date": "2026-05-02",
+    "google_ads": {
+      "cpa": 61.20,
+      "roas": 2.6,
+      "ctr": 0.038,
+      "spend": 1840,
+      "conversions": 30
+    },
+    "seo": {
+      "organic_sessions": 4300,
+      "keyword_rankings_avg": 8.2
+    },
+    "cro": {
+      "conversion_rate": 0.034
+    }
+  },
+  "yesterday": {
+    "date": "2026-05-01",
+    "google_ads": {
+      "cpa": 44.80,
+      "roas": 3.6,
+      "ctr": 0.041,
+      "spend": 1820,
+      "conversions": 41
+    },
+    "seo": {
+      "organic_sessions": 2950,
+      "keyword_rankings_avg": 8.1
+    },
+    "cro": {
+      "conversion_rate": 0.035
+    }
+  }
+}

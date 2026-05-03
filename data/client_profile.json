@@ -1,0 +1,42 @@
+{
+  "client_name": "TechFlow SaaS",
+  "contact_name": "Sarah",
+  "services": ["Google Ads", "SEO", "CRO"],
+  "goals": {
+    "primary": "Reduce CAC below $45",
+    "secondary": "Grow organic leads 20% QoQ"
+  },
+  "key_metrics": {
+    "google_ads": {
+      "cpa": { "target": 45, "alert_if_above": 54 },
+      "roas": { "target": 3.5, "alert_if_below": 2.8 },
+      "ctr": { "target": 0.04, "alert_if_below": 0.03 }
+    },
+    "seo": {
+      "organic_sessions": {
+        "alert_on_drop_pct": 20,
+        "alert_on_spike_pct": 30
+      },
+      "keyword_rankings_avg": {
+        "alert_on_drop_pct": 15
+      }
+    },
+    "cro": {
+      "conversion_rate": {
+        "alert_on_drop_pct": 15,
+        "alert_on_spike_pct": 25
+      }
+    }
+  },
+  "qualitative_context": {
+    "recent_creative_launch": "New ad creative batch A/B test launched Monday — testing urgency-based headlines vs benefit-based",
+    "aeo_sentiment": {
+      "score": 72,
+      "direction": "declining",
+      "note": "ChatGPT and Perplexity describing TechFlow as mid-market option — working on authority content to shift positioning"
+    },
+    "cro_signals": "Mobile checkout drop-off increased last week, Hotjar shows users hesitating at payment form — new simplified form ships Thursday",
+    "search_intent_shift": "Branded query volume down 8%, competitor terms up — monitoring"
+  },
+  "communication_style": "concise and direct — Sarah is a CMO, she wants the so-what not the what"
+}
